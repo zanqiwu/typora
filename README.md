@@ -1,0 +1,2 @@
+# typora
+free software
